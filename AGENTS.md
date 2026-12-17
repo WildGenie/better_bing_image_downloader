@@ -72,6 +72,7 @@ repository. Read this before making non-trivial changes.
 
 ### Commit messages
 
+- Ajanlar ayrı dal ya da worktree açmaz; ana klasörde main dalında çalışır. İş bitince değişen dosyalar git_commit ile commitlenip push edilir, ortada commitlenmemiş dosya bırakılmaz. Eskiden açılmış bir slot ya da worktree varsa içindeki iş main'e alınır, push edilir ve slot kaldırılır.
 Use [Conventional Commits](https://www.conventionalcommits.org/):
 `feat:`, `fix:`, `refactor:`, `test:`, `docs:`, `chore:`. Scope is
 optional but useful (`feat(duckduckgo): add region code`).
